@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SADSS</string>
+    <string name="dashboard_title">SADSS</string>
+    <string name="dashboard_description">Verwalten Sie Ihre landwirtschaftlichen Aktivitäten an einem Ort.</string>
+    <string name="application_language">App-Sprache</string>
+    <string name="choose_language">Wählen Sie Ihre bevorzugte Sprache</string>
+    <string name="agricultural_modules">Landwirtschaftliche Module</string>
+
+    <string name="smart_crop_calendar">Intelligenter Anbaukalender</string>
+    <string name="crop_calendar_description">Planen Sie Pflanzarbeiten und verfolgen Sie den Anbauzeitplan.</string>
+
+    <string name="farm_record_keeper">Betriebsbuchführung</string>
+    <string name="farm_record_description">Erfassen Sie Einnahmen, Ausgaben sowie Gewinn und Verlust Ihres Betriebs.</string>
+
+    <string name="automated_price_engine">Automatisierte Preisanalyse</string>
+    <string name="price_engine_description">Vergleichen Sie manuell eingegebene Preise für landwirtschaftliche Produkte.</string>
+
+    <string name="farmers_marketplace">Landwirtschaftlicher Marktplatz</string>
+    <string name="marketplace_description">Erstellen Sie lokale Angebote für landwirtschaftliche Produkte.</string>
+
+    <!-- Farm Record Keeper -->
+    <string name="farm_record_screen_title">Betriebsbuchführung</string>
+    <string name="farm_record_screen_description">Verfolgen Sie die Einnahmen, Ausgaben und die finanzielle Leistung Ihres landwirtschaftlichen Betriebs.</string>
+
+    <string name="total_income">Gesamteinnahmen</string>
+    <string name="total_expenses">Gesamtausgaben</string>
+    <string name="net_profit_loss">Nettogewinn / Nettoverlust</string>
+
+    <string name="add_income">Einnahme hinzufügen</string>
+    <string name="add_expense">Ausgabe hinzufügen</string>
+    <string name="farm_records">Betriebsaufzeichnungen</string>
+    <string name="no_farm_records">Es wurden noch keine Betriebsaufzeichnungen hinzugefügt.</string>
+
+    <!-- Currency -->
+    <string name="currency">Währung</string>
+    <string name="rate_per_unit_currency_label">Preis pro Einheit</string>
+    <string name="rate_per_unit_currency_value">Preis pro %1$s: %2$s</string>
+
+    <!-- Record Information -->
+    <string name="record_type">Typ: %1$s</string>
+    <string name="record_date">Datum: %1$s</string>
+    <string name="quantity_label">Menge: %1$s %2$s</string>
+    <string name="rate_per_unit">Preis pro %1$s: %2$s</string>
+    <string name="total_amount">Gesamtbetrag: %1$s</string>
+
+    <string name="view_details">Details anzeigen</string>
+    <string name="delete">Löschen</string>
+
+    <!-- Add Income and Expense Dialog -->
+    <string name="add_farm_income">Betriebseinnahme hinzufügen</string>
+    <string name="add_farm_expense">Betriebsausgabe hinzufügen</string>
+
+    <string name="description">Beschreibung</string>
+    <string name="detailed_description">Ausführliche Beschreibung</string>
+    <string name="transaction_details_placeholder">Geben Sie weitere Informationen zu diesem Vorgang ein</string>
+
+    <string name="quantity">Menge</string>
+    <string name="unit_of_measurement">Einheit (kg, Liter, Säcke usw.)</string>
+    <string name="rate_per_unit_rub">Preis pro Einheit</string>
+
+    <string name="calculated_total">Berechneter Gesamtbetrag: %1$s</string>
+    <string name="enter_valid_quantity_rate">Geben Sie eine gültige Menge und einen gültigen Preis ein</string>
+    <string name="transaction_date">Transaktionsdatum: %1$s</string>
+
+    <!-- Validation Messages -->
+    <string name="enter_description_error">Geben Sie eine Beschreibung ein.</string>
+    <string name="valid_quantity_error">Geben Sie eine gültige Menge größer als null ein.</string>
+    <string name="enter_unit_error">Geben Sie eine Maßeinheit ein.</string>
+    <string name="valid_rate_error">Geben Sie einen gültigen Preis pro Einheit ein.</string>
+    <string name="invalid_values_error">Die eingegebenen Werte sind zu groß oder ungültig.</string>
+    <!-- General Buttons -->
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="close">Schließen</string>
+    <string name="confirm">Bestätigen</string>
+
+    <!-- Transaction Details -->
+    <string name="transaction_details">Transaktionsdetails</string>
+    <string name="record_type_label">Aufzeichnungstyp: %1$s</string>
+    <string name="detailed_description_label">Ausführliche Beschreibung: %1$s</string>
+    <string name="no_additional_description">Keine zusätzliche Beschreibung vorhanden.</string>
+    <string name="rate_per_unit_label">Preis pro Einheit: %1$s</string>
+    <string name="transaction_date_label">Transaktionsdatum: %1$s</string>
+
+    <!-- Deletion -->
+    <string name="confirm_deletion">Löschen bestätigen</string>
+    <string name="delete_record_confirmation">Möchten Sie „%1$s“ wirklich löschen?</string>
+    <string name="yes_delete">Ja, löschen</string>
+
+    <!-- Record Types -->
+    <string name="income_type">Einnahme</string>
+    <string name="expense_type">Ausgabe</string>
+
+
+    <!-- Smart Crop Calendar -->
+    <string name="crop_calendar_title">Intelligenter Anbaukalender</string>
+    <string name="saved_crop_schedules">Gespeicherte Anbaupläne</string>
+    <string name="no_saved_schedules">Noch keine Anbaupläne gespeichert.</string>
+    <string name="planting_date_label">Pflanzdatum: %1$s</string>
+    <string name="number_of_plants_label">Anzahl der Pflanzen: %1$d</string>
+    <string name="expected_yield_per_plant_label">Erwarteter Ertrag pro Pflanze: %1$.2f kg</string>
+    <string name="expected_total_harvest">Erwartete Gesamternte: %1$.2f kg</string>
+    <string name="view">Ansehen</string>
+    <string name="select_crop">Kultur auswählen</string>
+    <string name="choose_crop">Kultur auswählen</string>
+    <string name="add_custom_crop">Eigene Kultur hinzufügen</string>
+    <string name="select_planting_date">Pflanzdatum auswählen</string>
+    <string name="planting_date_button">Pflanzdatum: %1$s</string>
+    <string name="no_crops_available">Noch keine Kulturen verfügbar.</string>
+    <string name="selected_crop">Ausgewählte Kultur: %1$s</string>
+    <string name="number_of_plants_seedlings">Anzahl der Pflanzen / Setzlinge</string>
+    <string name="expected_yield_per_plant_kg">Erwarteter Ertrag pro Pflanze (kg)</string>
+    <string name="generate_crop_schedule">Anbauplan erstellen</string>
+    <string name="valid_number_of_plants">Bitte geben Sie eine gültige Pflanzenanzahl ein.</string>
+    <string name="valid_expected_yield">Bitte geben Sie einen gültigen erwarteten Ertrag pro Pflanze ein.</string>
+    <string name="no_activity_templates">Für diese Kultur wurden keine Arbeitsvorlagen gefunden.</string>
+    <string name="schedule_generated_success">Anbauplan erfolgreich erstellt. Erinnerungen für bevorstehende Tätigkeiten wurden eingerichtet.</string>
+    <string name="generated_crop_activities">Geplante Anbauarbeiten</string>
+    <string name="scheduled_activity_date">Geplant: %1$s</string>
+    <string name="days_after_planting">Tag %1$d nach dem Pflanzen</string>
+    <string name="completed">Abgeschlossen</string>
+    <string name="pending">Ausstehend</string>
+    <string name="complete_earlier_activity">Bitte schließen Sie zuerst die vorherige Tätigkeit ab: %1$s</string>
+    <string name="activity_marked_completed">%1$s wurde als abgeschlossen markiert.</string>
+    <string name="activity_marked_incomplete">%1$s wurde als nicht abgeschlossen markiert.</string>
+    <string name="previous_schedule_loaded">Der zuvor erstellte Anbauplan wurde geladen.</string>
+    <string name="selected_schedule_loaded">Anbauplan für %1$s geladen.</string>
+    <string name="schedule_deleted">Anbauplan gelöscht.</string>
+    <string name="notification_permission_denied">Die Benachrichtigungsberechtigung wurde nicht erteilt. Sie können sie in den Telefoneinstellungen aktivieren.</string>
+    <string name="crop_name">Kulturname</string>
+    <string name="crop_type">Kulturart</string>
+    <string name="crop_activities">Anbauarbeiten</string>
+    <string name="activity_instructions">Geben Sie jede Tätigkeit und die Anzahl der Tage nach dem Pflanzen ein.</string>
+    <string name="activity_name">Name der Tätigkeit</string>
+    <string name="days_after_planting_label">Tage nach dem Pflanzen</string>
+    <string name="add_activity_to_list">Tätigkeit zur Liste hinzufügen</string>
+    <string name="remove">Entfernen</string>
+    <string name="enter_activity_name">Bitte geben Sie einen Tätigkeitsnamen ein.</string>
+    <string name="valid_days_after_planting">Bitte geben Sie eine gültige Anzahl von Tagen ein (0 oder mehr).</string>
+    <string name="enter_crop_name">Bitte geben Sie einen Kulturnamen ein.</string>
+    <string name="enter_crop_type">Bitte geben Sie eine Kulturart ein.</string>
+    <string name="valid_activity_days">Bitte geben Sie eine gültige Anzahl von Tagen für die Tätigkeit ein.</string>
+    <string name="activity_name_or_clear_days">Geben Sie einen Tätigkeitsnamen ein oder leeren Sie das Tagesfeld.</string>
+    <string name="add_at_least_one_activity">Fügen Sie mindestens eine Anbauarbeit hinzu.</string>
+    <string name="crop_already_exists">Diese Kultur existiert bereits. Bitte wählen Sie einen anderen Namen.</string>
+    <string name="custom_crop_added">Eigene Kultur erfolgreich hinzugefügt.</string>
+    <string name="save_crop">Kultur speichern</string>
+    <string name="delete_crop_schedule_title">Anbauplan löschen?</string>
+    <string name="delete_schedule_confirmation">Möchten Sie diesen Anbauplan wirklich löschen? Zugehörige Tätigkeiten werden ebenfalls gelöscht. Die Kultur und ihre Arbeitsvorlagen bleiben erhalten.</string>
+    <string name="unknown_crop">Unbekannte Kultur</string>
+
+</resources>

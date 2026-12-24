@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">SADSS</string>
+    <string name="dashboard_title">SADSS</string>
+    <string name="dashboard_description">Gerencie todas as suas atividades agrícolas em um só lugar.</string>
+    <string name="application_language">Idioma da aplicação</string>
+    <string name="choose_language">Escolha o seu idioma preferido</string>
+    <string name="agricultural_modules">Módulos agrícolas</string>
+    <string name="smart_crop_calendar">Calendário inteligente de culturas</string>
+    <string name="crop_calendar_description">Planeje as atividades de plantio e acompanhe o calendário das culturas.</string>
+    <string name="farm_record_keeper">Registo da exploração agrícola</string>
+    <string name="farm_record_description">Registe as receitas, despesas, lucros e prejuízos da sua exploração.</string>
+    <string name="automated_price_engine">Análise automatizada de preços</string>
+    <string name="price_engine_description">Compare os preços dos produtos agrícolas introduzidos manualmente.</string>
+    <string name="farmers_marketplace">Mercado agrícola</string>
+    <string name="marketplace_description">Crie anúncios locais para produtos agrícolas.</string>
+
+    <!-- Farm Record Keeper -->
+    <string name="farm_record_screen_title">Registo da Exploração Agrícola</string>
+    <string name="farm_record_screen_description">Acompanhe as receitas, despesas e o desempenho financeiro da sua exploração agrícola.</string>
+
+    <string name="total_income">Receita Total</string>
+    <string name="total_expenses">Despesas Totais</string>
+    <string name="net_profit_loss">Lucro Líquido / Prejuízo</string>
+
+    <string name="currency">Moeda</string>
+    <string name="add_income">Adicionar Receita</string>
+    <string name="add_expense">Adicionar Despesa</string>
+    <string name="farm_records">Registos Agrícolas</string>
+    <string name="no_farm_records">Ainda não foram adicionados registos agrícolas.</string>
+
+    <string name="record_type">Tipo: %1$s</string>
+    <string name="record_date">Data: %1$s</string>
+    <string name="quantity_label">Quantidade: %1$s %2$s</string>
+    <string name="rate_per_unit">Preço por %1$s: %2$s</string>
+    <string name="total_amount">Valor Total: %1$s</string>
+
+    <string name="view_details">Ver Detalhes</string>
+    <string name="delete">Eliminar</string>
+
+    <!-- Add Income and Expense Dialog -->
+    <string name="add_farm_income">Adicionar Receita Agrícola</string>
+    <string name="add_farm_expense">Adicionar Despesa Agrícola</string>
+
+    <string name="description">Descrição</string>
+    <string name="detailed_description">Descrição Detalhada</string>
+    <string name="transaction_details_placeholder">Introduza mais informações sobre esta transação</string>
+
+    <string name="quantity">Quantidade</string>
+    <string name="unit_of_measurement">Unidade (kg, litros, sacos, etc.)</string>
+    <string name="rate_per_unit_rub">Preço por unidade</string>
+    <string name="rate_per_unit_currency_label">Preço por unidade</string>
+    <string name="rate_per_unit_currency_value">Preço por %1$s: %2$s</string>
+
+    <string name="calculated_total">Total Calculado: %1$s</string>
+    <string name="enter_valid_quantity_rate">Introduza uma quantidade e um preço válidos</string>
+    <string name="transaction_date">Data da transação: %1$s</string>
+
+    <!-- Validation Messages -->
+    <string name="enter_description_error">Introduza uma descrição.</string>
+    <string name="valid_quantity_error">Introduza uma quantidade válida superior a zero.</string>
+    <string name="enter_unit_error">Introduza uma unidade de medida.</string>
+    <string name="valid_rate_error">Introduza um preço por unidade válido.</string>
+    <string name="invalid_values_error">Os valores introduzidos são demasiado elevados ou inválidos.</string>
+
+    <!-- General Buttons -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="confirm">Confirmar</string>
+    <!-- Transaction Details -->
+    <string name="transaction_details">Detalhes da Transação</string>
+    <string name="record_type_label">Tipo de Registo: %1$s</string>
+    <string name="detailed_description_label">Descrição Detalhada: %1$s</string>
+    <string name="no_additional_description">Não foi fornecida nenhuma descrição adicional.</string>
+    <string name="rate_per_unit_label">Preço por unidade: %1$s</string>
+    <string name="transaction_date_label">Data da transação: %1$s</string>
+
+    <!-- Deletion -->
+    <string name="confirm_deletion">Confirmar Eliminação</string>
+    <string name="delete_record_confirmation">Tem a certeza de que pretende eliminar «%1$s»?</string>
+    <string name="yes_delete">Sim, Eliminar</string>
+
+    <!-- Record Types -->
+    <string name="income_type">Receita</string>
+    <string name="expense_type">Despesa</string>
+
+
+    <!-- Smart Crop Calendar -->
+    <string name="crop_calendar_title">Calendário Inteligente de Culturas</string>
+    <string name="saved_crop_schedules">Calendários de cultivo guardados</string>
+    <string name="no_saved_schedules">Ainda não existem calendários de cultivo guardados.</string>
+    <string name="planting_date_label">Data de plantação: %1$s</string>
+    <string name="number_of_plants_label">Número de plantas: %1$d</string>
+    <string name="expected_yield_per_plant_label">Produção esperada por planta: %1$.2f kg</string>
+    <string name="expected_total_harvest">Produção total esperada: %1$.2f kg</string>
+    <string name="view">Ver</string>
+    <string name="select_crop">Selecionar cultura</string>
+    <string name="choose_crop">Escolher uma cultura</string>
+    <string name="add_custom_crop">Adicionar cultura personalizada</string>
+    <string name="select_planting_date">Selecionar data de plantação</string>
+    <string name="planting_date_button">Data de plantação: %1$s</string>
+    <string name="no_crops_available">Ainda não existem culturas disponíveis.</string>
+    <string name="selected_crop">Cultura selecionada: %1$s</string>
+    <string name="number_of_plants_seedlings">Número de plantas / mudas</string>
+    <string name="expected_yield_per_plant_kg">Produção esperada por planta (kg)</string>
+    <string name="generate_crop_schedule">Gerar calendário de cultivo</string>
+    <string name="valid_number_of_plants">Introduza um número válido de plantas.</string>
+    <string name="valid_expected_yield">Introduza uma produção esperada válida por planta.</string>
+    <string name="no_activity_templates">Não foram encontrados modelos de atividades para esta cultura.</string>
+    <string name="schedule_generated_success">Calendário de cultivo gerado com sucesso. Foram programados lembretes para as próximas atividades.</string>
+    <string name="generated_crop_activities">Atividades de cultivo geradas</string>
+    <string name="scheduled_activity_date">Agendado: %1$s</string>
+    <string name="days_after_planting">Dia %1$d após a plantação</string>
+    <string name="completed">Concluído</string>
+    <string name="pending">Pendente</string>
+    <string name="complete_earlier_activity">Conclua primeiro a atividade anterior: %1$s</string>
+    <string name="activity_marked_completed">%1$s foi marcado como concluído.</string>
+    <string name="activity_marked_incomplete">%1$s foi marcado como incompleto.</string>
+    <string name="previous_schedule_loaded">O calendário gerado anteriormente foi carregado.</string>
+    <string name="selected_schedule_loaded">Calendário de cultivo de %1$s carregado.</string>
+    <string name="schedule_deleted">Calendário de cultivo eliminado.</string>
+    <string name="notification_permission_denied">A permissão para notificações não foi concedida. Pode ativá-la nas definições do telemóvel.</string>
+    <string name="crop_name">Nome da cultura</string>
+    <string name="crop_type">Tipo de cultura</string>
+    <string name="crop_activities">Atividades de cultivo</string>
+    <string name="activity_instructions">Introduza cada atividade e o número de dias após a plantação.</string>
+    <string name="activity_name">Nome da atividade</string>
+    <string name="days_after_planting_label">Dias após a plantação</string>
+    <string name="add_activity_to_list">Adicionar atividade à lista</string>
+    <string name="remove">Remover</string>
+    <string name="enter_activity_name">Introduza o nome de uma atividade.</string>
+    <string name="valid_days_after_planting">Introduza um número válido de dias (0 ou mais).</string>
+    <string name="enter_crop_name">Introduza o nome de uma cultura.</string>
+    <string name="enter_crop_type">Introduza o tipo de cultura.</string>
+    <string name="valid_activity_days">Introduza um número válido de dias para a atividade.</string>
+    <string name="activity_name_or_clear_days">Introduza o nome de uma atividade ou limpe o campo dos dias.</string>
+    <string name="add_at_least_one_activity">Adicione pelo menos uma atividade de cultivo.</string>
+    <string name="crop_already_exists">Esta cultura já existe. Escolha outro nome.</string>
+    <string name="custom_crop_added">Cultura personalizada adicionada com sucesso.</string>
+    <string name="save_crop">Guardar cultura</string>
+    <string name="delete_crop_schedule_title">Eliminar calendário de cultivo?</string>
+    <string name="delete_schedule_confirmation">Tem a certeza de que pretende eliminar este calendário? As atividades associadas também serão eliminadas. A cultura e os seus modelos de atividades serão mantidos.</string>
+    <string name="unknown_crop">Cultura desconhecida</string>
+
+</resources>

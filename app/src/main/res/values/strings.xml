@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Application -->
+    <string name="app_name">SADSS</string>
+    <string name="dashboard_title">SADSS</string>
+    <string name="dashboard_description">Manage your farm activities in one place.</string>
+
+    <!-- Language -->
+    <string name="application_language">Application Language</string>
+    <string name="choose_language">Choose your preferred language</string>
+
+    <!-- Dashboard -->
+    <string name="agricultural_modules">Agricultural Modules</string>
+    <string name="smart_crop_calendar">Smart Crop Calendar</string>
+    <string name="farm_record_keeper">Farm Record Keeper</string>
+    <string name="automated_price_engine">Automated Price Engine</string>
+    <string name="farmers_marketplace">Farmers Marketplace</string>
+
+    <!-- Farm Record Keeper -->
+    <string name="farm_record_screen_title">Farm Record Keeper</string>
+    <string name="farm_record_screen_description">Record and monitor your farm income and expenses.</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="net_profit_loss">Net Profit / Loss</string>
+    <string name="add_income">Add Income</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="farm_records">Farm Records</string>
+    <string name="no_farm_records">No farm records available yet.</string>
+
+    <!-- Record Types -->
+    <string name="income_type">Income</string>
+    <string name="expense_type">Expense</string>
+    <string name="record_type">Record type: %1$s</string>
+    <string name="record_type_label">Record type: %1$s</string>
+
+    <!-- Currency -->
+    <string name="currency">Currency</string>
+    <string name="rate_per_unit_currency_label">Rate per unit</string>
+    <string name="rate_per_unit_currency_value">Rate per %1$s: %2$s</string>
+
+    <!-- Transaction Details -->
+    <string name="description">Description</string>
+    <string name="detailed_description">Additional Details</string>
+    <string name="transaction_details_placeholder">Enter additional information about this transaction</string>
+    <string name="quantity">Quantity</string>
+    <string name="unit_of_measurement">Unit of Measurement</string>
+    <string name="quantity_label">Quantity: %1$s %2$s</string>
+    <string name="rate_per_unit">Rate per %1$s: %2$s</string>
+    <string name="rate_per_unit_rub">Rate per unit</string>
+    <string name="total_amount">Total amount: %1$s</string>
+    <string name="calculated_total">Calculated total: %1$s</string>
+    <string name="enter_valid_quantity_rate">Enter valid quantity and rate</string>
+    <string name="transaction_details">Transaction Details</string>
+    <string name="detailed_description_label">Additional details: %1$s</string>
+    <string name="no_additional_description">No additional description</string>
+    <string name="transaction_date">Transaction date: %1$s</string>
+    <string name="transaction_date_label">Transaction date: %1$s</string>
+    <string name="record_date">Date: %1$s</string>
+
+    <!-- Dialogs and Actions -->
+    <string name="add_farm_income">Add Farm Income</string>
+    <string name="add_farm_expense">Add Farm Expense</string>
+    <string name="view_details">View Details</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="confirm">Confirm</string>
+    <string name="confirm_deletion">Confirm Deletion</string>
+    <string name="delete_record_confirmation">Are you sure you want to delete "%1$s"?</string>
+    <string name="yes_delete">Yes, Delete</string>
+
+    <!-- Validation -->
+    <string name="enter_description_error">Please enter a description.</string>
+    <string name="valid_quantity_error">Please enter a valid quantity greater than zero.</string>
+    <string name="enter_unit_error">Please enter a unit of measurement.</string>
+    <string name="valid_rate_error">Please enter a valid rate greater than zero.</string>
+    <string name="invalid_values_error">Please enter valid values.</string>
+
+    <!-- Smart Crop Calendar -->
+    <string name="crop_calendar_title">Smart Crop Calendar</string>
+    <string name="saved_crop_schedules">Saved Crop Schedules</string>
+    <string name="no_saved_schedules">No saved crop schedules yet.</string>
+    <string name="planting_date_label">Planting date: %1$s</string>
+    <string name="number_of_plants_label">Number of plants: %1$d</string>
+    <string name="expected_yield_per_plant_label">Expected yield per plant: %1$.2f kg</string>
+    <string name="expected_total_harvest">Expected total harvest: %1$.2f kg</string>
+    <string name="view">View</string>
+    <string name="select_crop">Select Crop</string>
+    <string name="choose_crop">Choose a crop</string>
+    <string name="add_custom_crop">Add Custom Crop</string>
+    <string name="select_planting_date">Select Planting Date</string>
+    <string name="planting_date_button">Planting Date: %1$s</string>
+    <string name="no_crops_available">No crops are available yet.</string>
+    <string name="selected_crop">Selected crop: %1$s</string>
+    <string name="number_of_plants_seedlings">Number of plants / seedlings</string>
+    <string name="expected_yield_per_plant_kg">Expected yield per plant (kg)</string>
+    <string name="generate_crop_schedule">Generate Crop Schedule</string>
+    <string name="valid_number_of_plants">Please enter a valid number of plants.</string>
+    <string name="valid_expected_yield">Please enter a valid expected yield per plant.</string>
+    <string name="no_activity_templates">No activity templates found for this crop.</string>
+    <string name="schedule_generated_success">Crop schedule generated successfully. Reminders have been arranged for upcoming activities.</string>
+    <string name="generated_crop_activities">Generated Crop Activities</string>
+    <string name="scheduled_activity_date">Scheduled: %1$s</string>
+    <string name="days_after_planting">Day %1$d after planting</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+    <string name="complete_earlier_activity">Complete the earlier activity first: %1$s</string>
+    <string name="activity_marked_completed">%1$s marked as completed.</string>
+    <string name="activity_marked_incomplete">%1$s marked as incomplete.</string>
+    <string name="previous_schedule_loaded">Previously generated schedule loaded.</string>
+    <string name="selected_schedule_loaded">%1$s schedule loaded.</string>
+    <string name="schedule_deleted">Crop schedule deleted.</string>
+    <string name="notification_permission_denied">Notification permission was not granted. You can enable it in your phone settings.</string>
+    <string name="crop_name">Crop Name</string>
+    <string name="crop_type">Crop Type</string>
+    <string name="crop_activities">Crop Activities</string>
+    <string name="activity_instructions">Enter each activity and the number of days after planting.</string>
+    <string name="activity_name">Activity Name</string>
+    <string name="days_after_planting_label">Days After Planting</string>
+    <string name="add_activity_to_list">Add Activity to List</string>
+    <string name="remove">Remove</string>
+    <string name="enter_activity_name">Enter an activity name.</string>
+    <string name="valid_days_after_planting">Enter a valid number of days (0 or more).</string>
+    <string name="enter_crop_name">Enter a crop name.</string>
+    <string name="enter_crop_type">Enter a crop type.</string>
+    <string name="valid_activity_days">Enter a valid number of days for the activity.</string>
+    <string name="activity_name_or_clear_days">Enter an activity name or clear the days field.</string>
+    <string name="add_at_least_one_activity">Add at least one crop activity.</string>
+    <string name="crop_already_exists">This crop already exists. Choose another name.</string>
+    <string name="custom_crop_added">Custom crop added successfully.</string>
+    <string name="save_crop">Save Crop</string>
+    <string name="delete_crop_schedule_title">Delete Crop Schedule?</string>
+    <string name="delete_schedule_confirmation">Are you sure you want to delete this schedule? Its associated activities will also be deleted. The crop itself and its activity templates will remain.</string>
+    <string name="unknown_crop">Unknown crop</string>
+
+    <!-- Dashboard descriptions -->
+    <string name="crop_calendar_description">Plan and monitor your crop activities.</string>
+    <string name="farm_record_keeper_description">Record and monitor your farm income and expenses.</string>
+    <string name="price_engine_description">Compare agricultural product prices.</string>
+    <string name="marketplace_description">Connect with farmers and agricultural buyers.</string>
+
+    <string name="farm_record_description">Record and monitor your farm income and expenses.</string>
+    <string name="rate_per_unit_label">Rate per unit: %1$s</string>
+
+</resources>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SADSS</string>
+    <string name="dashboard_title">SADSS</string>
+    <string name="dashboard_description">Управляйте всеми сельскохозяйственными работами в одном месте.</string>
+    <string name="application_language">Язык приложения</string>
+    <string name="choose_language">Выберите предпочитаемый язык</string>
+    <string name="agricultural_modules">Сельскохозяйственные модули</string>
+
+    <string name="smart_crop_calendar">Умный календарь выращивания культур</string>
+    <string name="crop_calendar_description">Планируйте посадочные работы и отслеживайте график выращивания культур.</string>
+    <string name="farm_record_keeper">Учёт фермерского хозяйства</string>
+    <string name="farm_record_description">Учитывайте доходы, расходы и прибыль или убытки хозяйства.</string>
+    <string name="automated_price_engine">Автоматизированный анализ цен</string>
+    <string name="price_engine_description">Сравнивайте введённые вручную цены на сельскохозяйственную продукцию.</string>
+    <string name="farmers_marketplace">Фермерская торговая площадка</string>
+    <string name="marketplace_description">Создавайте местные объявления о продаже сельскохозяйственной продукции.</string>
+
+    <!-- Farm Record Keeper -->
+    <string name="farm_record_screen_title">Учёт фермерских записей</string>
+    <string name="farm_record_screen_description">Отслеживайте доходы, расходы и финансовые показатели вашего хозяйства.</string>
+
+    <string name="total_income">Общий доход</string>
+    <string name="total_expenses">Общие расходы</string>
+    <string name="net_profit_loss">Чистая прибыль / убыток</string>
+
+    <string name="add_income">Добавить доход</string>
+    <string name="add_expense">Добавить расход</string>
+    <string name="farm_records">Записи хозяйства</string>
+    <string name="no_farm_records">Записи хозяйства пока не добавлены.</string>
+
+    <!-- Currency -->
+    <string name="currency">Валюта</string>
+    <string name="rate_per_unit_currency_label">Цена за единицу</string>
+    <string name="rate_per_unit_currency_value">Цена за %1$s: %2$s</string>
+
+    <!-- Record Information -->
+    <string name="record_type">Тип: %1$s</string>
+    <string name="record_date">Дата: %1$s</string>
+    <string name="quantity_label">Количество: %1$s %2$s</string>
+    <string name="rate_per_unit">Цена за %1$s: %2$s</string>
+    <string name="total_amount">Общая сумма: %1$s</string>
+
+    <string name="view_details">Подробнее</string>
+    <string name="delete">Удалить</string>
+
+    <!-- Add Income and Expense Dialog -->
+    <string name="add_farm_income">Добавить доход хозяйства</string>
+    <string name="add_farm_expense">Добавить расход хозяйства</string>
+
+    <string name="description">Описание</string>
+    <string name="detailed_description">Подробное описание</string>
+    <string name="transaction_details_placeholder">Введите дополнительную информацию об этой операции</string>
+
+    <string name="quantity">Количество</string>
+    <string name="unit_of_measurement">Единица измерения (кг, литры, мешки и т. д.)</string>
+    <string name="rate_per_unit_rub">Цена за единицу</string>
+
+    <string name="calculated_total">Рассчитанная сумма: %1$s</string>
+    <string name="enter_valid_quantity_rate">Введите корректное количество и цену</string>
+    <string name="transaction_date">Дата операции: %1$s</string>
+
+    <!-- Validation Messages -->
+    <string name="enter_description_error">Введите описание.</string>
+    <string name="valid_quantity_error">Введите корректное количество больше нуля.</string>
+    <string name="enter_unit_error">Введите единицу измерения.</string>
+    <string name="valid_rate_error">Введите корректную цену за единицу.</string>
+    <string name="invalid_values_error">Введённые значения слишком велики или некорректны.</string>
+
+    <!-- General Buttons -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="close">Закрыть</string>
+    <string name="confirm">Подтвердить</string>
+    <!-- Transaction Details -->
+    <string name="transaction_details">Сведения об операции</string>
+    <string name="record_type_label">Тип записи: %1$s</string>
+    <string name="detailed_description_label">Подробное описание: %1$s</string>
+    <string name="no_additional_description">Дополнительное описание отсутствует.</string>
+    <string name="rate_per_unit_label">Цена за единицу: %1$s</string>
+    <string name="transaction_date_label">Дата операции: %1$s</string>
+
+    <!-- Deletion -->
+    <string name="confirm_deletion">Подтверждение удаления</string>
+    <string name="delete_record_confirmation">Вы уверены, что хотите удалить запись «%1$s»?</string>
+    <string name="yes_delete">Да, удалить</string>
+
+    <!-- Record Types -->
+    <string name="income_type">Доход</string>
+    <string name="expense_type">Расход</string>
+
+
+    <!-- Smart Crop Calendar -->
+    <string name="crop_calendar_title">Умный календарь выращивания культур</string>
+    <string name="saved_crop_schedules">Сохранённые графики выращивания</string>
+    <string name="no_saved_schedules">Сохранённых графиков выращивания пока нет.</string>
+    <string name="planting_date_label">Дата посадки: %1$s</string>
+    <string name="number_of_plants_label">Количество растений: %1$d</string>
+    <string name="expected_yield_per_plant_label">Ожидаемый урожай с одного растения: %1$.2f кг</string>
+    <string name="expected_total_harvest">Ожидаемый общий урожай: %1$.2f кг</string>
+    <string name="view">Просмотр</string>
+    <string name="select_crop">Выберите культуру</string>
+    <string name="choose_crop">Выберите культуру</string>
+    <string name="add_custom_crop">Добавить свою культуру</string>
+    <string name="select_planting_date">Выберите дату посадки</string>
+    <string name="planting_date_button">Дата посадки: %1$s</string>
+    <string name="no_crops_available">Доступных культур пока нет.</string>
+    <string name="selected_crop">Выбранная культура: %1$s</string>
+    <string name="number_of_plants_seedlings">Количество растений / саженцев</string>
+    <string name="expected_yield_per_plant_kg">Ожидаемый урожай с одного растения (кг)</string>
+    <string name="generate_crop_schedule">Создать график выращивания</string>
+    <string name="valid_number_of_plants">Введите правильное количество растений.</string>
+    <string name="valid_expected_yield">Введите правильный ожидаемый урожай с одного растения.</string>
+    <string name="no_activity_templates">Для этой культуры не найдены шаблоны работ.</string>
+    <string name="schedule_generated_success">График выращивания успешно создан. Напоминания о предстоящих работах настроены.</string>
+    <string name="generated_crop_activities">Запланированные работы по выращиванию</string>
+    <string name="scheduled_activity_date">Запланировано: %1$s</string>
+    <string name="days_after_planting">День %1$d после посадки</string>
+    <string name="completed">Выполнено</string>
+    <string name="pending">Ожидает выполнения</string>
+    <string name="complete_earlier_activity">Сначала выполните предыдущую работу: %1$s</string>
+    <string name="activity_marked_completed">%1$s отмечено как выполненное.</string>
+    <string name="activity_marked_incomplete">%1$s отмечено как невыполненное.</string>
+    <string name="previous_schedule_loaded">Ранее созданный график загружен.</string>
+    <string name="selected_schedule_loaded">График для культуры «%1$s» загружен.</string>
+    <string name="schedule_deleted">График выращивания удалён.</string>
+    <string name="notification_permission_denied">Разрешение на уведомления не предоставлено. Его можно включить в настройках телефона.</string>
+    <string name="crop_name">Название культуры</string>
+    <string name="crop_type">Тип культуры</string>
+    <string name="crop_activities">Работы по выращиванию</string>
+    <string name="activity_instructions">Введите каждую работу и количество дней после посадки.</string>
+    <string name="activity_name">Название работы</string>
+    <string name="days_after_planting_label">Дней после посадки</string>
+    <string name="add_activity_to_list">Добавить работу в список</string>
+    <string name="remove">Убрать</string>
+    <string name="enter_activity_name">Введите название работы.</string>
+    <string name="valid_days_after_planting">Введите правильное количество дней (0 или больше).</string>
+    <string name="enter_crop_name">Введите название культуры.</string>
+    <string name="enter_crop_type">Введите тип культуры.</string>
+    <string name="valid_activity_days">Введите правильное количество дней для этой работы.</string>
+    <string name="activity_name_or_clear_days">Введите название работы или очистите поле количества дней.</string>
+    <string name="add_at_least_one_activity">Добавьте хотя бы одну работу по выращиванию.</string>
+    <string name="crop_already_exists">Эта культура уже существует. Выберите другое название.</string>
+    <string name="custom_crop_added">Ваша культура успешно добавлена.</string>
+    <string name="save_crop">Сохранить культуру</string>
+    <string name="delete_crop_schedule_title">Удалить график выращивания?</string>
+    <string name="delete_schedule_confirmation">Вы уверены, что хотите удалить этот график? Все связанные с ним работы также будут удалены. Сама культура и её шаблоны работ останутся.</string>
+    <string name="unknown_crop">Неизвестная культура</string>
+
+</resources>

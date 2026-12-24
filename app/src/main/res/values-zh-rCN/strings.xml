@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">SADSS</string>
+    <string name="dashboard_title">SADSS</string>
+    <string name="dashboard_description">在一个地方管理您的所有农场活动。</string>
+    <string name="application_language">应用语言</string>
+    <string name="choose_language">请选择您偏好的语言</string>
+    <string name="agricultural_modules">农业功能模块</string>
+    <string name="smart_crop_calendar">智能作物日历</string>
+    <string name="crop_calendar_description">规划种植活动并跟踪作物种植计划。</string>
+    <string name="farm_record_keeper">农场记录管理</string>
+    <string name="farm_record_description">记录农场收入、支出以及利润或亏损。</string>
+    <string name="automated_price_engine">自动化价格分析</string>
+    <string name="price_engine_description">比较手动输入的农产品价格。</string>
+    <string name="farmers_marketplace">农产品交易市场</string>
+    <string name="marketplace_description">发布本地农产品信息。</string>
+
+    <!-- Farm Record Keeper -->
+    <string name="farm_record_screen_title">农场记录管理</string>
+    <string name="farm_record_screen_description">跟踪农场收入、支出和财务状况。</string>
+
+    <string name="total_income">总收入</string>
+    <string name="total_expenses">总支出</string>
+    <string name="net_profit_loss">净利润 / 净亏损</string>
+
+    <string name="currency">货币</string>
+    <string name="add_income">添加收入</string>
+    <string name="add_expense">添加支出</string>
+    <string name="farm_records">农场记录</string>
+    <string name="no_farm_records">尚未添加任何农场记录。</string>
+
+    <string name="record_type">类型：%1$s</string>
+    <string name="record_date">日期：%1$s</string>
+    <string name="quantity_label">数量：%1$s %2$s</string>
+    <string name="rate_per_unit">每%1$s价格：%2$s</string>
+    <string name="total_amount">总金额：%1$s</string>
+
+    <string name="view_details">查看详情</string>
+    <string name="delete">删除</string>
+
+    <!-- Add Income and Expense Dialog -->
+    <string name="add_farm_income">添加农场收入</string>
+    <string name="add_farm_expense">添加农场支出</string>
+
+    <string name="description">描述</string>
+    <string name="detailed_description">详细描述</string>
+    <string name="transaction_details_placeholder">输入有关此交易的更多信息</string>
+
+    <string name="quantity">数量</string>
+    <string name="unit_of_measurement">单位（公斤、升、袋等）</string>
+    <string name="rate_per_unit_rub">单位价格</string>
+    <string name="rate_per_unit_currency_label">单位价格</string>
+    <string name="rate_per_unit_currency_value">每%1$s价格：%2$s</string>
+
+    <string name="calculated_total">计算总额：%1$s</string>
+    <string name="enter_valid_quantity_rate">请输入有效的数量和价格</string>
+    <string name="transaction_date">交易日期：%1$s</string>
+
+    <!-- Validation Messages -->
+    <string name="enter_description_error">请输入描述。</string>
+    <string name="valid_quantity_error">请输入大于零的有效数量。</string>
+    <string name="enter_unit_error">请输入计量单位。</string>
+    <string name="valid_rate_error">请输入有效的单位价格。</string>
+    <string name="invalid_values_error">输入的数值过大或无效。</string>
+
+    <!-- General Buttons -->
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="confirm">确认</string>
+
+    <!-- Transaction Details -->
+    <string name="transaction_details">交易详情</string>
+    <string name="record_type_label">记录类型：%1$s</string>
+    <string name="detailed_description_label">详细描述：%1$s</string>
+    <string name="no_additional_description">未提供其他描述。</string>
+    <string name="rate_per_unit_label">单位价格：%1$s</string>
+    <string name="transaction_date_label">交易日期：%1$s</string>
+
+    <!-- Deletion -->
+    <string name="confirm_deletion">确认删除</string>
+    <string name="delete_record_confirmation">确定要删除“%1$s”吗？</string>
+    <string name="yes_delete">是，删除</string>
+
+    <!-- Record Types -->
+    <string name="income_type">收入</string>
+    <string name="expense_type">支出</string>
+
+
+    <!-- Smart Crop Calendar -->
+    <string name="crop_calendar_title">智能作物日历</string>
+    <string name="saved_crop_schedules">已保存的种植计划</string>
+    <string name="no_saved_schedules">尚未保存任何种植计划。</string>
+    <string name="planting_date_label">种植日期：%1$s</string>
+    <string name="number_of_plants_label">植物数量：%1$d</string>
+    <string name="expected_yield_per_plant_label">每株预计产量：%1$.2f 千克</string>
+    <string name="expected_total_harvest">预计总收成：%1$.2f 千克</string>
+    <string name="view">查看</string>
+    <string name="select_crop">选择作物</string>
+    <string name="choose_crop">选择一种作物</string>
+    <string name="add_custom_crop">添加自定义作物</string>
+    <string name="select_planting_date">选择种植日期</string>
+    <string name="planting_date_button">种植日期：%1$s</string>
+    <string name="no_crops_available">目前没有可用的作物。</string>
+    <string name="selected_crop">已选作物：%1$s</string>
+    <string name="number_of_plants_seedlings">植物 / 幼苗数量</string>
+    <string name="expected_yield_per_plant_kg">每株预计产量（千克）</string>
+    <string name="generate_crop_schedule">生成种植计划</string>
+    <string name="valid_number_of_plants">请输入有效的植物数量。</string>
+    <string name="valid_expected_yield">请输入有效的每株预计产量。</string>
+    <string name="no_activity_templates">未找到此作物的活动模板。</string>
+    <string name="schedule_generated_success">种植计划已成功生成。已为即将进行的活动安排提醒。</string>
+    <string name="generated_crop_activities">已生成的作物活动</string>
+    <string name="scheduled_activity_date">计划日期：%1$s</string>
+    <string name="days_after_planting">种植后第 %1$d 天</string>
+    <string name="completed">已完成</string>
+    <string name="pending">待处理</string>
+    <string name="complete_earlier_activity">请先完成之前的活动：%1$s</string>
+    <string name="activity_marked_completed">%1$s 已标记为完成。</string>
+    <string name="activity_marked_incomplete">%1$s 已标记为未完成。</string>
+    <string name="previous_schedule_loaded">已加载之前生成的种植计划。</string>
+    <string name="selected_schedule_loaded">已加载 %1$s 的种植计划。</string>
+    <string name="schedule_deleted">种植计划已删除。</string>
+    <string name="notification_permission_denied">未获得通知权限。您可以在手机设置中启用此权限。</string>
+    <string name="crop_name">作物名称</string>
+    <string name="crop_type">作物类型</string>
+    <string name="crop_activities">作物活动</string>
+    <string name="activity_instructions">输入每项活动以及种植后的天数。</string>
+    <string name="activity_name">活动名称</string>
+    <string name="days_after_planting_label">种植后的天数</string>
+    <string name="add_activity_to_list">将活动添加到列表</string>
+    <string name="remove">移除</string>
+    <string name="enter_activity_name">请输入活动名称。</string>
+    <string name="valid_days_after_planting">请输入有效的天数（0 或更大）。</string>
+    <string name="enter_crop_name">请输入作物名称。</string>
+    <string name="enter_crop_type">请输入作物类型。</string>
+    <string name="valid_activity_days">请输入该活动的有效天数。</string>
+    <string name="activity_name_or_clear_days">请输入活动名称或清空天数字段。</string>
+    <string name="add_at_least_one_activity">请至少添加一项作物活动。</string>
+    <string name="crop_already_exists">此作物已存在。请选择其他名称。</string>
+    <string name="custom_crop_added">自定义作物已成功添加。</string>
+    <string name="save_crop">保存作物</string>
+    <string name="delete_crop_schedule_title">删除种植计划？</string>
+    <string name="delete_schedule_confirmation">确定要删除此计划吗？与其关联的活动也将被删除。作物本身及其活动模板将保留。</string>
+    <string name="unknown_crop">未知作物</string>
+
+</resources>
